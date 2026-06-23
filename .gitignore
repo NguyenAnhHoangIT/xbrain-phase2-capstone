@@ -1,0 +1,9 @@
+# Ignore everything by default
+*
+
+# Do not ignore the .gitignore file itself
+!.gitignore
+
+# Do not ignore the tf-1 directory and its contents
+!tf-1/
+!tf-1/**
